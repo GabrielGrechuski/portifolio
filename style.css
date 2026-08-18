@@ -1,0 +1,316 @@
+/* Responsividade para computador */
+
+/* Definições padrões para toda a página */
+html{
+  scroll-behavior: smooth; /* Rola a tela até a ancoragem */
+}
+
+/* Formata os botões de seleção do menu de navegação */
+a, a:visited{
+    text-decoration: none;
+    color:#FFF;
+}
+
+a:hover{
+    color: green;
+}
+
+body{
+    background-color: #808080;
+    color:#FFF;
+    margin: 0 auto;
+    max-width: 1600px;
+}
+
+/* Contrução do Cabeçalho do site */
+header{
+    background-color: #363636;
+    width: 100%;
+    height: 200px;
+    position: relative;
+}
+
+/* Configurações do botão menu */
+#botao-menu {
+    display: none;
+}
+
+#links-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+/* Nome */
+#div_name_header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 85%;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 250%;
+}
+
+/* Frase */
+#div_label_header{
+    display: flex;
+    justify-content:end;
+    padding-right: 2%;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 120%;
+}
+
+/* Menu de navegação */
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+    font-family: 'Courier', Courier, monospace;
+
+    background-color: #1C1C1C;
+}
+
+/* Formatação da área Sobre */
+#sobre{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+img{
+    border-radius: 50%;
+}
+
+#img-perfil{
+    width: 400px;
+    max-width: 80%;
+    padding: 5%;
+    box-sizing: border-box;
+}
+
+.container{
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+.container h2{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 3rem;
+}
+
+.container h3{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 2rem;
+}
+
+.container p{
+    font-family: 'Courier', Courier, monospace;
+    font-size: 1.3rem;
+    text-align: justify;
+}
+
+/* Formatação da área Formação */
+.linha-separadora{
+    border-bottom: 2px solid white;
+    max-width: 90%;
+}
+
+.organizacao-elementos-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.elementos-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.elementos-container p{
+    font-family: 'Courier', Courier, monospace;
+    font-size: 100%;
+    text-align: center;
+}
+
+/* Formatação da área Portifólio */
+.img-portifolio{
+    max-width: 200px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Formatação da área Contato */
+#contato .organizacao-elementos-container{
+    border: 1px solid black;
+}
+
+#contato p{
+    margin: 0 auto;
+}
+
+.entrada-texto{
+    width: 100%;
+    height: 30px;
+    margin-top: 1%;
+    margin-bottom: 3%;
+    padding-left: 5px;
+    box-sizing: border-box;
+
+    border: 1px solid black;
+    border-radius: 8px;
+}
+
+#mensagemContato{
+    height: 90px;
+}
+
+#enviar-botao{
+    width: 200px;
+    height: 50px;
+
+    font-size: 25px;
+    font-family: 'Courier', Courier, monospace;
+
+    border: 1px solid black;
+    border-radius: 8px;
+
+    display: block;
+    margin: 0 auto;
+}
+
+/* Formatação do Rodapé */
+footer{
+    background-color: #363636;
+    color:#FFF;
+
+    margin: 0 auto;
+    width: 100%;
+    height: 50px;
+
+    text-align: center;
+    margin-top: 10px;
+    padding: 3px;
+}
+
+/* Formatação da imagem de Voltar ao Topo */
+#voltar-topo{
+    width: 50px;
+    position: fixed;
+    left: 10px;
+    bottom: 10px;
+    
+    border: 1px solid black;
+}
+
+/* Responsividade para celular */
+@media (max-width: 768px) {
+
+    header {
+        height: 160px;
+    }
+
+    #div_name_header {
+        font-size: 150%;
+    }
+
+    #div_label_header {
+        justify-content: center;
+        padding-right: 0;
+        font-size: 90%;
+    }
+
+    #botao-menu {
+        display: block;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 30px;
+        cursor: pointer;
+        margin-left: auto;
+        margin-right: 20px;
+    }
+
+    #links-menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+
+    #links-menu.ativo {
+        display: flex;
+    }
+
+    #links-menu h2 {
+        margin: 10px 0;
+    }
+
+    nav {
+        flex-direction: column;
+        padding: 10px 0;
+    }
+
+    nav h2 {
+        margin: 5px 0;
+    }
+
+    .container {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .container h2 {
+        font-size: 2.5rem;
+    }
+
+    .container h3 {
+        font-size: 1.8rem;
+    }
+
+    .container p {
+        font-size: 1rem;
+    }
+
+    #sobre {
+        flex-direction: column;
+    }
+
+    #img-perfil {
+        width: 250px;
+        max-width: 80%;
+        padding: 5%;
+        box-sizing: border-box;
+    }
+
+    .organizacao-elementos-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .elementos-container {
+        width: 90%;
+    }
+
+    .img-portifolio {
+        max-width: 150px;
+    }
+
+    #contato {
+        padding-left: 8%;
+        padding-right: 8%;
+    }
+
+    .entrada-texto {
+        width: 100%;
+    }
+
+    #enviar-botao {
+        width: 80%;
+    }
+}

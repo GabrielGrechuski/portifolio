@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <title>Gabriel Grechuski</title>
+</head>
+<body>
+    <a href="#div_name_header"><img src="images/seta-para-cima.PNG" alt="Voltar para o topo" id="voltar-topo"></a>
+    <header>
+        <div id="div_name_header">
+            <h1 id="h1_header">Gabriel Grechuski</h1>
+        </div>
+        <div id="div_label_header">
+            <label id="label_header">A development in construction...</label>
+        </div>
+    </header>
+
+    <nav>
+        <button id="botao-menu">☰</button>
+
+        <div id="links-menu">
+            <h2><a href="#sobre">Sobre</a></h2>
+            <h2><a href="#formacao">Formação</a></h2>
+            <h2><a href="#portifolio">Portifólio</a></h2>
+            <h2><a href="#contato">Contato</a></h2>
+        </div>
+    </nav>
+
+    <main>
+        <section class="container" id="sobre">
+            <div class="organizacao-elementos-container">
+                <img src="images/imagem-gabriel-grechuski.jpg" alt="Foto de Gabriel Grechuski" id="img-perfil">
+
+                <div>
+                    <h2>SOBRE</h2>
+                    <p>Estudante de Tecnologia em Análise e Desenvolvimento de Sistemas, interessado em desenvolvimento de software e na criação de soluções que unam tecnologia, organização e praticidade. Atualmente, venho aprimorando meus conhecimentos em programação, banco de dados e desenvolvimento de aplicações.</p>
+                </div>
+            </div>
+        </section>
+        <hr class="linha-separadora">
+        <section class="container" id="formacao">
+            <div>
+                <h2>FORMAÇÃO</h2>
+                <p>Minha formação acadêmica reúne diferentes áreas do conhecimento, proporcionando uma visão interdisciplinar que contribui para minha forma de compreender e resolver problemas. Atualmente, estou direcionando minha experiência para a área de desenvolvimento de software, buscando constantemente aprimorar meus conhecimentos técnicos.</p>
+            </div>
+            <div class="organizacao-elementos-container">
+                <div class="elementos-container">
+                    <h3>Técnico</h3>
+                    <p>Área: Informática</p>
+                    <p>Instituição: IFPR</p>
+                    <p>Ano de Formação: 2017</p>
+                </div>
+                <div class="elementos-container">
+                    <h3>TADS</h3>
+                    <p>Área: Desenvolvimento</p>
+                    <p>Instituição: Uninter</p>
+                    <p>Ano de Formação: 2027</p>
+                </div>
+                <div class="elementos-container">
+                    <h3>Matemática</h3>
+                    <p>Área: Licenciatura</p>
+                    <p>Instituição: Unopar</p>
+                    <p>Ano de Formação: 2023</p>
+                </div>
+                <div class="elementos-container">
+                    <h3>Química</h3>
+                    <p>Área: Licenciatura</p>
+                    <p>Instituição: IFPR</p>
+                    <p>Ano de Formação: 2021</p>
+                </div>
+            </div>
+        </section>
+        <hr class="linha-separadora">
+        <br>
+        <section class="container" id="portifolio">
+            <div>
+                <h2>PORTIFÓLIO</h2>
+                <p>A seguir, alguns dos projetos desenvolvidos ao longo da trajetória acadêmica e profissional. Cada projeto aborda temas diferentes e uso de tecnologias diferentes. Além disso, os projetos a seguir continuam em constante evolução.</p>
+            </div>
+            <div class="organizacao-elementos-container">
+                <div class="elementos-container">
+                    <img src="images/atomo.png" alt="Software de Visualização de Átomos" class="img-portifolio">
+                    <h3>Orbitais3D</h3>
+                </div>
+                <div class="elementos-container">
+                    <img src="images/task-manager.png" alt="Software de Gerenciamento de Tarefas" class="img-portifolio">
+                    <h3>Task Manager</h3>
+                </div>
+            </div>
+        </section>
+        <hr class="linha-separadora">
+        <section class="container" id="contato">
+            <div>
+                <h2>Contato</h2>
+                <p>Para informações, dúvidas ou outros assuntos relacionados aos projetos apresentados, utilize o formulário de contato abaixo.</p>
+                <br><br>
+            </div>
+            <form id="formContato">
+                <p>Nome: </p>
+                <input class="entrada-texto" id="nomeContato" type="text" name="input" placeholder=" Ex.: Bruno Silva">
+
+                <p>E-mail: </p>
+                <input class="entrada-texto" id="emailContato" type="email" name="input" placeholder=" exemplo@email.com">
+
+                <p>Mensagem: </p>
+                <input class="entrada-texto" id="mensagemContato" type="text" name="input" placeholder=" Sua mensagem aqui...">
+                <br>
+                <button id="enviar-botao" type="submit" name="enviar">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>@Copyright Gabriel Grechuski</p>
+    </footer>    
+</body>
+</html>
